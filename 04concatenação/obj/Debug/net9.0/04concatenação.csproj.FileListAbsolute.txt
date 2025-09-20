@@ -1,0 +1,14 @@
+C:\Users\gusta\OneDrive\Desktop\C# projetos\04concatenação\bin\Debug\net9.0\04concatenação.exe
+C:\Users\gusta\OneDrive\Desktop\C# projetos\04concatenação\bin\Debug\net9.0\04concatenação.deps.json
+C:\Users\gusta\OneDrive\Desktop\C# projetos\04concatenação\bin\Debug\net9.0\04concatenação.runtimeconfig.json
+C:\Users\gusta\OneDrive\Desktop\C# projetos\04concatenação\bin\Debug\net9.0\04concatenação.dll
+C:\Users\gusta\OneDrive\Desktop\C# projetos\04concatenação\bin\Debug\net9.0\04concatenação.pdb
+C:\Users\gusta\OneDrive\Desktop\C# projetos\04concatenação\obj\Debug\net9.0\04concatenação.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gusta\OneDrive\Desktop\C# projetos\04concatenação\obj\Debug\net9.0\04concatenação.AssemblyInfoInputs.cache
+C:\Users\gusta\OneDrive\Desktop\C# projetos\04concatenação\obj\Debug\net9.0\04concatenação.AssemblyInfo.cs
+C:\Users\gusta\OneDrive\Desktop\C# projetos\04concatenação\obj\Debug\net9.0\04concatenação.csproj.CoreCompileInputs.cache
+C:\Users\gusta\OneDrive\Desktop\C# projetos\04concatenação\obj\Debug\net9.0\04concatenação.dll
+C:\Users\gusta\OneDrive\Desktop\C# projetos\04concatenação\obj\Debug\net9.0\refint\04concatenação.dll
+C:\Users\gusta\OneDrive\Desktop\C# projetos\04concatenação\obj\Debug\net9.0\04concatenação.pdb
+C:\Users\gusta\OneDrive\Desktop\C# projetos\04concatenação\obj\Debug\net9.0\04concatenação.genruntimeconfig.cache
+C:\Users\gusta\OneDrive\Desktop\C# projetos\04concatenação\obj\Debug\net9.0\ref\04concatenação.dll
